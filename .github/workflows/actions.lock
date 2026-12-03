@@ -5,10 +5,10 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/publish.yml':
         - 'actions/checkout@v6.1.0'
-        - 'actions/setup-java@v5.1.0'
+        - 'actions/setup-java@v5.7.0'
     '.github/workflows/tests.yml':
         - 'actions/checkout@v6.1.0'
-        - 'actions/setup-java@v5.1.0'
+        - 'actions/setup-java@v5.7.0'
         - 'actions/upload-artifact@v6.0.0'
 dependencies:
     'actions/checkout@v6.1.0':
@@ -16,9 +16,9 @@ dependencies:
         commit: 'sha1-d23441a48e516b6c34aea4fa41551a30e30af803'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/setup-java@v5.1.0':
-        ref: 'v5.1.0'
-        commit: 'sha1-f2beeb24e141e01a676f977032f5a29d81c9e27e'
+    'actions/setup-java@v5.7.0':
+        ref: 'v5.7.0'
+        commit: 'sha1-b6effb05e454b25005698d916606bdc6ffcbf961'
         owner_id: 44036562
         repo_id: 196057608
     'actions/upload-artifact@v6.0.0':
